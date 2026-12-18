@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7fbfa">
+  <title>Boracay Island | My Favorite Place</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Boracay home">
+      <span class="brand-icon" aria-hidden="true">☀</span>
+      <span>Island Notes</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="header-link" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A little piece of paradise</p>
+        <h1>Boracay,<br><span>my happy place.</span></h1>
+        <p class="hero-description">
+          Soft white sand, clear blue water, and sunsets that make you slow down.
+          Welcome to one of my favorite places in the Philippines.
+        </p>
+        <a class="button button-light" href="#about">
+          Explore the island <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+
+      <div class="hero-caption">
+        <span>WHITE BEACH</span>
+        <span>AKLAN, PHILIPPINES</span>
+      </div>
+      <span class="hero-decoration" aria-hidden="true">BORACAY</span>
+    </section>
+
+    <section class="intro section-shell" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A place to breathe</p>
+        <h2>More than a beach.<br><span>A feeling you take home.</span></h2>
+      </div>
+
+      <div class="intro-copy">
+        <p>
+          Boracay is a small island in Aklan, in the Western Visayas region of the
+          Philippines. It is loved for its powdery white sand, turquoise water,
+          and warm island welcome.
+        </p>
+        <p>
+          Once a quiet home for local fishing communities, the island grew into a
+          destination known around the world. Restoration efforts have helped
+          make it cleaner and more sustainable for everyone.
+        </p>
+        <p>
+          I love Boracay for the calm it brings. Watching the sun set over White
+          Beach makes the busy parts of life feel far away.
+        </p>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-shell">
+        <div class="gallery-heading">
+          <div>
+            <p class="eyebrow">Postcards from the shore</p>
+            <h2>Island moments</h2>
+          </div>
+          <p>A few views I never get tired of.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card-large">
+            <img
+              src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1400&q=85"
+              alt="A wide view of a tropical beach"
+            >
+            <figcaption><span>01</span> White Beach</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+              src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85"
+              alt="Waves rolling onto a tropical shore"
+            >
+            <figcaption><span>02</span> Tropical Shore</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85"
+              alt="A colorful sunset over the water"
+            >
+            <figcaption><span>03</span> Sunset Sailing</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+              src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=900&q=85"
+              alt="A tropical beach beneath a warm sky"
+            >
+            <figcaption><span>04</span> Sandcastle Art</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+              src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=85"
+              alt="Golden sunset over the sea"
+            >
+            <figcaption><span>05</span> Golden Hour</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+              src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85"
+              alt="A bright tropical beach with clear water"
+            >
+            <figcaption><span>06</span> Crystal Cove</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow">Let’s keep in touch</p>
+        <h2>Have a favorite<br><span>island memory?</span></h2>
+        <p>
+          Send me a note. I’d love to hear about the places that make you happy.
+        </p>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <label for="name">Your name</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="e.g. Alex Santos"
+            required
+          >
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email address</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="you@example.com"
+            required
+          >
+        </div>
+
+        <div class="form-row">
+          <label for="message">Your message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Write a little something..."
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button class="button button-dark" type="submit">
+            Send message <span aria-hidden="true">↗</span>
+          </button>
+          <button class="reset-button" type="reset">Clear form</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home">
+      <span class="brand-icon" aria-hidden="true">☀</span>
+      <span>Island Notes</span>
+    </a>
+
+    <p>Made with a little sunshine by <strong>ESPINOSA MARK GABRIEL I.</strong></p>
+    <p class="footer-meta">BSCS, 1CS - B <span>·</span> © 2026</p>
+  </footer>
+</body>
+</html>
